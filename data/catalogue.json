@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19",
+ "built": "2026-12-20",
  "price_basis": "Open, high, low, close and volume are split adjusted. 'a' is the close adjusted for splits and dividends, kept only for checking. Dividends and splits are listed as events. Times are the exchange's local time and label the START of each bar.",
  "securities": [
   {
@@ -486,9 +486,9 @@
    "currency": "USD",
    "timezone": "UTC",
    "days": 3652,
-   "first": "2016-12-19",
-   "last": "2026-12-18",
-   "last_close": 45702.8281,
+   "first": "2016-12-20",
+   "last": "2026-12-19",
+   "last_close": 47046.8398,
    "dividends": 0,
    "splits": 0,
    "intraday": [
@@ -505,10 +505,10 @@
    "file": "data/daily/ETH-USD.json",
    "currency": "USD",
    "timezone": "UTC",
-   "days": 3327,
+   "days": 3328,
    "first": "2017-11-09",
-   "last": "2026-12-18",
-   "last_close": 1514.7931,
+   "last": "2026-12-19",
+   "last_close": 1563.3582,
    "dividends": 0,
    "splits": 0,
    "intraday": []
